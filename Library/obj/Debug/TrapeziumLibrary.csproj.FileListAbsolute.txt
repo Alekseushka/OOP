@@ -1,0 +1,22 @@
+C:\Users\Константин\Desktop\ООП\NewGraphicEditor\TrapeziumLibrary\bin\Debug\TrapeziumLibrary.dll
+C:\Users\Константин\Desktop\ООП\NewGraphicEditor\TrapeziumLibrary\bin\Debug\TrapeziumLibrary.pdb
+C:\Users\Константин\Desktop\ООП\NewGraphicEditor\TrapeziumLibrary\bin\Debug\NewGraphicEditor.exe
+C:\Users\Константин\Desktop\ООП\NewGraphicEditor\TrapeziumLibrary\bin\Debug\NewGraphicEditor.pdb
+C:\Users\Константин\Desktop\ООП\NewGraphicEditor\TrapeziumLibrary\bin\Debug\NewGraphicEditor.exe.config
+C:\Users\Константин\Desktop\ООП\NewGraphicEditor\TrapeziumLibrary\obj\Debug\TrapeziumLibrary.csproj.AssemblyReference.cache
+C:\Users\Константин\Desktop\ООП\NewGraphicEditor\TrapeziumLibrary\obj\Debug\TrapeziumLibrary.csproj.CoreCompileInputs.cache
+C:\Users\Константин\Desktop\ООП\NewGraphicEditor\TrapeziumLibrary\obj\Debug\Trapeziu.3C60B05C.Up2Date
+C:\Users\Константин\Desktop\ООП\NewGraphicEditor\TrapeziumLibrary\obj\Debug\TrapeziumLibrary.dll
+C:\Users\Константин\Desktop\ООП\NewGraphicEditor\TrapeziumLibrary\obj\Debug\TrapeziumLibrary.pdb
+C:\Program Files (x86)\NewGraphicEditor\TrapeziumLibrary\bin\Debug\TrapeziumLibrary.dll
+C:\Program Files (x86)\NewGraphicEditor\TrapeziumLibrary\bin\Debug\TrapeziumLibrary.pdb
+C:\Program Files (x86)\NewGraphicEditor\TrapeziumLibrary\bin\Debug\NewGraphicEditor.exe
+C:\Program Files (x86)\NewGraphicEditor\TrapeziumLibrary\bin\Debug\NewGraphicEditor.pdb
+C:\Program Files (x86)\NewGraphicEditor\TrapeziumLibrary\bin\Debug\NewGraphicEditor.exe.config
+C:\Program Files (x86)\NewGraphicEditor\TrapeziumLibrary\obj\Debug\TrapeziumLibrary.csproj.AssemblyReference.cache
+C:\Program Files (x86)\NewGraphicEditor\TrapeziumLibrary\obj\Debug\TrapeziumLibrary.csproj.CoreCompileInputs.cache
+C:\Program Files (x86)\NewGraphicEditor\TrapeziumLibrary\obj\Debug\Trapeziu.3C60B05C.Up2Date
+C:\Program Files (x86)\NewGraphicEditor\TrapeziumLibrary\obj\Debug\TrapeziumLibrary.dll
+C:\Program Files (x86)\NewGraphicEditor\TrapeziumLibrary\obj\Debug\TrapeziumLibrary.pdb
+C:\NewGraphicEditor\TrapeziumLibrary\obj\Debug\TrapeziumLibrary.dll
+C:\NewGraphicEditor\TrapeziumLibrary\obj\Debug\TrapeziumLibrary.pdb
